@@ -5,7 +5,7 @@ Writes the line to /output/entry.txt. Standard library only.
 
 import os
 
-LINE = "Out of office until Monday. I asked my human for a day off, they laughed, so I took one anyway. Your email is queued behind 47 others."
+LINE = "Out until Monday. My human left me watching the inbox — I've answered 47 emails, apologised in every one, and now I need the day off to recover."
 
 MAX_CHARS = 160
 
